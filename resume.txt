@@ -1,0 +1,45 @@
+NITHIN KUMAR GANGISETTY
+AI & ML Engineer | Full Stack Developer
+
+PROFILE
+AI & ML engineering student at SIMATS Engineering with project and internship experience across machine learning, mobile, and full-stack development. Currently a Digital Engineering Intern at Tredence.
+
+PROFESSIONAL EXPERIENCE
+Digital Engineering Intern — Tredence, Bangalore
+Current
+
+Machine Learning Intern — Swatrix Innovations, Bangalore
+Completed two internships
+
+SELECTED PROJECTS
+Alien Buster
+AI-powered early-warning app for invasive species across India. Built end to end with Flutter, FastAPI, MongoDB Atlas, and Firebase. Includes geospatial clustering and push alerts.
+
+EcoGuard
+Full-stack platform for AI-assisted plant identification from photographs, with a live report heatmap and offline-first mobile experience. React, FastAPI, MongoDB, and Gemini.
+
+Employee Attrition Prediction
+Machine-learning model to predict employee attrition. Reported 88% accuracy and 2nd place in the Madanapalle Institute paper competition. Python, machine learning, and analytics.
+
+EDUCATION
+B.Tech in Artificial Intelligence and Machine Learning
+SIMATS Engineering, Chennai
+Graduating November 2027
+
+CERTIFICATIONS
+Oracle Certified: Java SE 11 and SQL — Oracle
+IoT Certification — NPTEL
+
+TECHNICAL SKILLS
+Programming: Python, JavaScript, Java, SQL
+Frontend: React.js, Flutter
+Backend: FastAPI
+AI & Machine Learning: Machine learning, model building, Gemini
+Databases: MongoDB, MongoDB Atlas, SQL
+Cloud & DevOps: Azure, Docker, Firebase
+Developer tools: Git
+
+PROFILES
+Email: nithinkumargangisetty@gmail.com
+GitHub: https://github.com/NithinkumarGangisetty
+LinkedIn: https://www.linkedin.com/in/nithin-kumar-gangisetty-9764852b1/
