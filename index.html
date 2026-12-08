@@ -480,6 +480,19 @@
       transition: color .2s ease, border-color .2s ease, gap .2s ease;
     }
     .project-details-trigger:hover { gap: 11px; border-color: var(--accent); color: var(--accent); }
+    .project-source-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      align-self: flex-start;
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color .2s ease, gap .2s ease;
+    }
+    .project-source-link:hover { gap: 10px; color: var(--accent); }
     .project-details-fallback { margin-top: 12px; color: var(--muted); font-size: 11px; }
     .project-details-fallback summary { width: fit-content; color: var(--accent); cursor: pointer; }
     .project-details-fallback div { padding-top: 10px; }
@@ -516,6 +529,7 @@
     .timeline-item::before { position: absolute; top: 7px; left: -28px; width: 9px; height: 9px; border: 2px solid var(--accent); border-radius: 50%; background: var(--bg); content: ""; }
     .timeline-item h4 { margin: 0 0 4px; color: #e8ebe4; font-size: 14px; font-weight: 600; }
     .timeline-item .organization { margin: 0; color: var(--muted); font-size: 12px; }
+    .timeline-item .timeline-responsibilities { max-width: 560px; margin: 8px 0 0; color: #aeb4a8; font-size: 11px; line-height: 1.65; }
     .timeline-item .date { display: inline-block; margin-top: 8px; color: var(--subtle); font-size: 10px; letter-spacing: .04em; }
     .timeline-item .supporting-copy { margin: 8px 0 0; color: #8e948a; font-size: 11px; line-height: 1.65; }
     .credentials { display: grid; gap: 10px; }
@@ -673,6 +687,27 @@
     .dialog-content h3 { margin-bottom: 7px; color: var(--text); font-size: 12px; font-weight: 600; letter-spacing: .01em; }
     .dialog-content p { margin-bottom: 0; color: var(--muted); font-size: 13px; line-height: 1.75; }
     .dialog-content .dialog-summary { margin: 0 0 21px; color: var(--text); font-size: 14px; }
+    .architecture-diagram {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr) 22px minmax(0, 1fr);
+      align-items: center;
+      gap: 9px;
+      margin-top: 12px;
+    }
+    .architecture-diagram span {
+      min-height: 68px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface-raised);
+      color: var(--text);
+      text-align: center;
+      font-size: 10px;
+      line-height: 1.45;
+    }
+    .architecture-diagram .architecture-arrow { min-height: 0; border: 0; background: transparent; color: var(--subtle); }
+    .copy-status { min-height: 18px; margin-top: 10px; color: var(--accent); font-size: 11px; }
     @keyframes dialog-appear { from { opacity: 0; transform: translateY(8px) scale(.99); } to { opacity: 1; transform: translateY(0) scale(1); } }
     .back-to-top {
       position: fixed;
@@ -927,7 +962,7 @@
           <p class="hero-intro">I’m <strong>Nithin Kumar Gangisetty</strong>, an AI &amp; ML engineering student who enjoys turning complex ideas into useful products. I’ve built across machine learning, mobile, and full-stack systems—and I’m currently a <strong>Digital Engineering Intern at Tredence</strong>.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#work">Explore projects <span aria-hidden="true">↗</span></a>
-            <a class="button" href="resume.txt" download>Download resume <span aria-hidden="true">↓</span></a>
+            <a class="button" href="Nithin_Kumar_Gangisetty_Resume.pdf" download="Nithin_Kumar_Gangisetty_Resume.pdf" type="application/pdf">Download resume <span aria-hidden="true">↓</span></a>
             <a class="button" href="#contact">Contact me</a>
           </div>
           <div class="hero-socials" aria-label="Professional profiles">
@@ -994,6 +1029,7 @@
               <div class="tags"><span>React</span><span>FastAPI</span><span>MongoDB</span><span>Gemini</span></div>
             </div>
             <button class="project-details-trigger" type="button" data-dialog-target="dialog-ecoguard" aria-controls="dialog-ecoguard" aria-haspopup="dialog" aria-label="View EcoGuard project details">Explore project <span aria-hidden="true">↗</span></button>
+            <a class="project-source-link" href="https://github.com/NithinkumarGangisetty/Eco_guard_pdd" target="_blank" rel="noopener noreferrer" aria-label="EcoGuard GitHub repository (opens in a new tab)">View GitHub <span aria-hidden="true">↗</span></a>
             <details class="project-details-fallback">
               <summary>Project details</summary>
               <div><h4>Problem</h4><p>Identify plant species from photographs, with reports displayed on a live heatmap.</p><h4>Architecture notes</h4><p>Described as a full-stack platform using React, FastAPI, MongoDB, and Gemini; the portfolio also notes an offline-first mobile experience. Detailed data flow is not documented.</p><h4>Contribution</h4><p>Existing notes describe the platform, report heatmap, and offline-first experience; individual feature ownership is not specified.</p></div>
@@ -1076,6 +1112,7 @@
               <article class="timeline-item">
                 <h4>Digital Engineering Intern</h4>
                 <p class="organization">Tredence · Bangalore</p>
+                <p class="timeline-responsibilities">Backend API development using FastAPI; Azure service integration; frontend and backend integration; full-stack development.</p>
                 <span class="date">Current</span>
               </article>
               <article class="timeline-item">
@@ -1121,9 +1158,11 @@
           <p>Open to relocation and new opportunities. Email me or connect through my professional profiles.</p>
           <div class="contact-links">
             <a class="button button-primary" href="mailto:nithinkumargangisetty@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+            <button class="button copy-email-button" type="button" data-copy-email="nithinkumargangisetty@gmail.com" aria-describedby="copy-email-status">Copy email <span aria-hidden="true">⧉</span></button>
             <a class="button" href="https://www.linkedin.com/in/nithin-kumar-gangisetty-9764852b1/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
             <a class="button" href="https://github.com/NithinkumarGangisetty" target="_blank" rel="noopener noreferrer">Explore GitHub <span aria-hidden="true">↗</span></a>
           </div>
+          <p class="copy-status" id="copy-email-status" role="status" aria-live="polite"></p>
         </div>
       </section>
     </div>
@@ -1152,6 +1191,18 @@
       <p class="dialog-summary" id="dialog-ecoguard-summary">A full-stack platform for AI-assisted plant identification.</p>
       <section><h3>Problem statement</h3><p>Help users identify plant species from photographs, with reports displayed on a live heatmap.</p></section>
       <section><h3>Architecture notes</h3><p>The portfolio describes a full-stack platform using React, FastAPI, MongoDB, and Gemini. It also notes an offline-first mobile experience; detailed data flow is not documented.</p></section>
+      <section>
+        <h3>Public repository architecture</h3>
+        <p>The public EcoGuard repository documents a React and Expo client layer, Firebase Cloud Functions and services, and Gemini-powered AI diagnosis.</p>
+        <div class="architecture-diagram" role="img" aria-label="Architecture: React and Expo clients connect to Firebase Cloud Functions and services, which use Gemini for AI diagnosis">
+          <span>React + Expo clients</span>
+          <span class="architecture-arrow" aria-hidden="true">→</span>
+          <span>Firebase Functions + services</span>
+          <span class="architecture-arrow" aria-hidden="true">→</span>
+          <span>Gemini AI diagnosis</span>
+        </div>
+        <p style="margin-top:12px"><a class="project-source-link" href="https://github.com/NithinkumarGangisetty/Eco_guard_pdd" target="_blank" rel="noopener noreferrer" aria-label="View EcoGuard source repository (opens in a new tab)">View source repository <span aria-hidden="true">↗</span></a></p>
+      </section>
       <section><h3>Contribution</h3><p>The project notes describe the plant-identification platform, report heatmap, and offline-first mobile experience. Individual feature ownership is not specified.</p></section>
       <section><h3>Technologies</h3><div class="tags"><span>React</span><span>FastAPI</span><span>MongoDB</span><span>Gemini</span></div></section>
     </div>
@@ -1258,6 +1309,37 @@
       themeToggle.setAttribute("aria-pressed", String(useLightTheme));
       themeToggle.setAttribute("aria-label", useLightTheme ? "Switch to dark theme" : "Switch to light theme");
       themeToggle.querySelector(".theme-label").textContent = useLightTheme ? "Dark theme" : "Light theme";
+    });
+
+    document.querySelectorAll("[data-copy-email]").forEach(button => {
+      const status = document.querySelector("#copy-email-status");
+      button.addEventListener("click", async () => {
+        const email = button.dataset.copyEmail;
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(email);
+          } else {
+            const input = document.createElement("textarea");
+            input.value = email;
+            input.setAttribute("readonly", "");
+            input.style.position = "fixed";
+            input.style.opacity = "0";
+            document.body.appendChild(input);
+            input.select();
+            const copied = document.execCommand("copy");
+            input.remove();
+            if (!copied) throw new Error("Copy command failed");
+          }
+          status.textContent = "Email copied.";
+          button.firstChild.textContent = "Copied ";
+          window.setTimeout(() => {
+            button.firstChild.textContent = "Copy email ";
+            status.textContent = "";
+          }, 2200);
+        } catch {
+          status.textContent = `Copy unavailable. Email: ${email}`;
+        }
+      });
     });
 
     const projectDialogOpeners = new WeakMap();
