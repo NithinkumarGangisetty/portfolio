@@ -5,12 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0c0e">
   <meta name="description" content="Nithin Kumar Gangisetty is an AI &amp; ML Engineer and Full Stack Developer building practical software across machine learning, mobile, and web.">
+  <meta name="keywords" content="Nithin Kumar Gangisetty, Full Stack Developer, AI Engineer, ML Engineer, FastAPI, Azure, Flutter, React">
+  <link rel="canonical" href="https://nithinkumargangisetty.github.io/portfolio/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Nithin Kumar Gangisetty — AI &amp; ML Engineer">
   <meta property="og:description" content="AI &amp; ML Engineer and Full Stack Developer. Explore Nithin's projects, experience, and skills.">
-  <meta property="og:image" content="profile.png">
+  <meta property="og:url" content="https://nithinkumargangisetty.github.io/portfolio/">
+  <meta property="og:image" content="https://nithinkumargangisetty.github.io/portfolio/profile.png">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Nithin Kumar Gangisetty — AI &amp; ML Engineer</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230b0c0e'/%3E%3Ctext x='50%25' y='54%25' fill='%23c9f27a' font-family='Arial,sans-serif' font-size='27' font-weight='700' text-anchor='middle' dominant-baseline='middle'%3ENG%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -530,6 +534,8 @@
     .timeline-item h4 { margin: 0 0 4px; color: #e8ebe4; font-size: 14px; font-weight: 600; }
     .timeline-item .organization { margin: 0; color: var(--muted); font-size: 12px; }
     .timeline-item .timeline-responsibilities { max-width: 560px; margin: 8px 0 0; color: #aeb4a8; font-size: 11px; line-height: 1.65; }
+    .timeline-list { margin: 9px 0 0; padding-left: 16px; color: #aeb4a8; font-size: 11px; line-height: 1.65; }
+    .timeline-list li + li { margin-top: 4px; }
     .timeline-item .date { display: inline-block; margin-top: 8px; color: var(--subtle); font-size: 10px; letter-spacing: .04em; }
     .timeline-item .supporting-copy { margin: 8px 0 0; color: #8e948a; font-size: 11px; line-height: 1.65; }
     .credentials { display: grid; gap: 10px; }
@@ -939,10 +945,10 @@
         <span class="menu-icon" aria-hidden="true"></span>
       </button>
       <div class="nav-links" id="primary-navigation">
+        <a href="#experience">Experience</a>
         <a href="#work">Work</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
         <a class="nav-contact" href="#contact">Let’s talk <span class="arrow" aria-hidden="true">↗</span></a>
       </div>
       <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
@@ -956,12 +962,12 @@
     <div class="container">
       <section class="hero" id="top" aria-labelledby="hero-title">
         <div class="hero-copy reveal">
-          <div class="eyebrow">AI &amp; machine learning · Full stack</div>
-          <h1 id="hero-title">Thoughtful tech.<br><span class="gradient-text">Real-world impact.</span></h1>
-          <p class="hero-role"><span class="typewriter" aria-label="AI and ML Engineer, Full Stack Developer, Software Engineer">AI &amp; ML Engineer</span><span class="typewriter-caret" aria-hidden="true"></span></p>
-          <p class="hero-intro">I’m <strong>Nithin Kumar Gangisetty</strong>, an AI &amp; ML engineering student who enjoys turning complex ideas into useful products. I’ve built across machine learning, mobile, and full-stack systems—and I’m currently a <strong>Digital Engineering Intern at Tredence</strong>.</p>
+          <div class="eyebrow">Full stack · AI &amp; ML · Digital engineering</div>
+          <h1 id="hero-title">Nithin Kumar<br><span class="gradient-text">Gangisetty.</span></h1>
+          <p class="hero-role"><span class="typewriter" aria-label="Full Stack Developer, AI and ML Engineer, Digital Engineer">Full Stack Developer</span><span class="typewriter-caret" aria-hidden="true"></span></p>
+          <p class="hero-intro">I build full-stack applications, backend systems, APIs and AI-powered solutions. Currently working as a <strong>Digital Engineering Intern at Tredence</strong>, with hands-on experience in backend development, Azure integration and application engineering.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore projects <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="#work">View my work <span aria-hidden="true">↗</span></a>
             <a class="button" href="Nithin_Kumar_Gangisetty_Resume.pdf" download="Nithin_Kumar_Gangisetty_Resume.pdf" type="application/pdf">Download resume <span aria-hidden="true">↓</span></a>
             <a class="button" href="#contact">Contact me</a>
           </div>
@@ -1061,12 +1067,12 @@
         </div>
         <div class="skills-grid">
           <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span><h3>Programming languages</h3><p>Python, JavaScript, Java, SQL</p></article>
-          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">UI</span><h3>Frontend development</h3><p>React.js, JavaScript, Flutter</p></article>
-          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">{ }</span><h3>Backend development</h3><p>Python, FastAPI</p></article>
-          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">AI</span><h3>AI &amp; machine learning</h3><p>Machine learning, model building, Gemini</p></article>
-          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">DB</span><h3>Databases</h3><p>MongoDB, MongoDB Atlas, SQL</p></article>
-          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">↗</span><h3>Cloud &amp; DevOps</h3><p>Azure, Docker, Firebase</p></article>
-          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">⌘</span><h3>Developer tools</h3><p>Git</p></article>
+          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">UI</span><h3>Frontend development</h3><p>React.js, Flutter, HTML, CSS, JavaScript</p></article>
+          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">{ }</span><h3>Backend development</h3><p>Python, FastAPI, REST APIs, API integration</p></article>
+          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">AI</span><h3>AI &amp; machine learning</h3><p>Machine learning, model development, TensorFlow, MobileNetV2, Gemini</p></article>
+          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">DB</span><h3>Databases</h3><p>MongoDB, MongoDB Atlas, SQL, Lakebase exposure</p></article>
+          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">☁</span><h3>Cloud &amp; DevOps</h3><p>Microsoft Azure, Blob Storage, Container Apps, Firebase, Docker</p></article>
+          <article class="skill-card reveal"><span class="skill-icon" aria-hidden="true">⌘</span><h3>Developer tools</h3><p>Git, GitHub, Postman, VS Code</p></article>
         </div>
       </section>
 
@@ -1112,12 +1118,26 @@
               <article class="timeline-item">
                 <h4>Digital Engineering Intern</h4>
                 <p class="organization">Tredence · Bangalore</p>
-                <p class="timeline-responsibilities">Backend API development using FastAPI; Azure service integration; frontend and backend integration; full-stack development.</p>
+                <ul class="timeline-list">
+                  <li>Developed Python and FastAPI backend modules and service endpoints for a Promo Optimizer / TPO Simulator application.</li>
+                  <li>Integrated application components supporting budget forecasting and what-if simulation workflows.</li>
+                  <li>Worked with Azure application infrastructure, including Blob Storage, Lakebase connectivity and SAS-token configuration.</li>
+                  <li>Tested APIs with Postman and investigated response-size, compression, concurrency and deployment-related issues.</li>
+                  <li>Supported frontend and backend integration across multiple application components.</li>
+                  <li>Used gzip compression, Docker, Git and Azure Container Apps workflows during development and debugging.</li>
+                  <li>Participated in branches, commits, pull requests and code-review-based source control workflows.</li>
+                </ul>
                 <span class="date">Current</span>
               </article>
               <article class="timeline-item">
                 <h4>Machine Learning Intern</h4>
                 <p class="organization">Swatrix Innovations · Bangalore</p>
+                <ul class="timeline-list">
+                  <li>Worked on Python-based machine learning project development across two internship engagements.</li>
+                  <li>Supported model development and experimentation workflows.</li>
+                  <li>Gained practical exposure to data processing and model evaluation.</li>
+                  <li>Worked through implementation and debugging stages of machine learning applications.</li>
+                </ul>
                 <span class="date">Completed · Two internships</span>
               </article>
             </div>
@@ -1128,8 +1148,9 @@
               Certifications
             </h3>
             <div class="credentials">
-              <div class="credential"><div><strong>Oracle Certified: Java SE 11 and SQL</strong><span>Oracle</span></div><span class="credential-badge">Certified</span></div>
-              <div class="credential"><div><strong>IoT Certification</strong><span>NPTEL</span></div><span class="credential-badge">Certified</span></div>
+              <div class="credential"><div><strong>Oracle Certified: Java SE 11</strong><span>Oracle</span></div><span class="credential-badge">Certified</span></div>
+              <div class="credential"><div><strong>Oracle Certified: SQL</strong><span>Oracle</span></div><span class="credential-badge">Certified</span></div>
+              <div class="credential"><div><strong>Internet of Things Certification</strong><span>NPTEL</span></div><span class="credential-badge">Certified</span></div>
             </div>
           </div>
         </div>
@@ -1176,7 +1197,9 @@
     <div class="dialog-content">
       <p class="dialog-summary" id="dialog-alien-summary">An AI-powered early-warning app for invasive species across India.</p>
       <section><h3>Problem statement</h3><p>Support earlier reporting and response to invasive-species sightings through geospatial clustering and push alerts.</p></section>
+      <section><h3>Proposed solution</h3><p>A mobile application and backend workflow for recording invasive-species sightings and supporting location-based monitoring and alerts.</p></section>
       <section><h3>Architecture notes</h3><p>The recorded end-to-end stack is Flutter, FastAPI, MongoDB Atlas, and Firebase. Component boundaries and data flow were not documented in the portfolio.</p></section>
+      <section><h3>Implementation areas</h3><p>Mobile application development, backend API integration, geospatial clustering and push notification workflows.</p></section>
       <section><h3>Contribution</h3><p>Built end to end. The documented capabilities include geospatial clustering and push alerts.</p></section>
       <section><h3>Technologies</h3><div class="tags"><span>Flutter</span><span>FastAPI</span><span>MongoDB Atlas</span><span>Firebase</span></div></section>
     </div>
@@ -1190,6 +1213,10 @@
     <div class="dialog-content">
       <p class="dialog-summary" id="dialog-ecoguard-summary">A full-stack platform for AI-assisted plant identification.</p>
       <section><h3>Problem statement</h3><p>Help users identify plant species from photographs, with reports displayed on a live heatmap.</p></section>
+      <section><h3>AI-assisted solution</h3><p>The public EcoGuard implementation provides photograph-based plant diagnosis, environmental reporting, and geographic visualization.</p></section>
+      <section><h3>Frontend architecture</h3><p>The repository documents a React and Vite web dashboard and an Expo React Native mobile application.</p></section>
+      <section><h3>Backend and AI integration</h3><p>Firebase Cloud Functions and services support the serverless workflow, with Gemini used for AI diagnosis.</p></section>
+      <section><h3>Database and data features</h3><p>The repository includes Firebase/Firestore rules and storage configuration, along with mapping, reporting and offline-first synchronization features.</p></section>
       <section><h3>Architecture notes</h3><p>The portfolio describes a full-stack platform using React, FastAPI, MongoDB, and Gemini. It also notes an offline-first mobile experience; detailed data flow is not documented.</p></section>
       <section>
         <h3>Public repository architecture</h3>
@@ -1216,6 +1243,7 @@
     <div class="dialog-content">
       <p class="dialog-summary" id="dialog-attrition-summary">A machine-learning model to predict which employees are likely to leave.</p>
       <section><h3>Problem statement</h3><p>Estimate employee attrition risk to help identify who may be likely to leave.</p></section>
+      <section><h3>Methodology</h3><p>The available project evidence documents a Python machine-learning and analytics implementation. Dataset details, preprocessing steps and the model algorithm are not documented in the current portfolio source.</p></section>
       <section><h3>Architecture notes</h3><p>The available notes identify a Python machine-learning model and analytics. Model family, training pipeline, and deployment architecture are not recorded.</p></section>
       <section><h3>Contribution</h3><p>The portfolio reports 88% accuracy and 2nd place in the Madanapalle Institute paper competition. More specific implementation responsibilities are not listed.</p></section>
       <section><h3>Technologies</h3><div class="tags"><span>Python</span><span>Machine Learning</span><span>Analytics</span></div></section>
@@ -1238,6 +1266,13 @@
   <script>
     document.documentElement.classList.add("js-enabled");
 
+    const experienceSection = document.querySelector("#experience");
+    const aboutSection = document.querySelector("#about");
+    const workSection = document.querySelector("#work");
+    if (experienceSection && aboutSection && workSection) {
+      aboutSection.after(experienceSection);
+    }
+
     const menuButton = document.querySelector(".menu-toggle");
     const navigation = document.querySelector("#primary-navigation");
     const navigationLinks = [...navigation.querySelectorAll("a")];
@@ -1256,7 +1291,7 @@
 
     backToTop.hidden = false;
 
-    const roles = ["AI & ML Engineer", "Full Stack Developer", "Software Engineer"];
+    const roles = ["Full Stack Developer", "AI & ML Engineer", "Digital Engineer"];
     let activeRole = 0;
     let deletingRole = true;
     let typeTimer = 0;
@@ -1375,8 +1410,8 @@
 
     const terminalCommands = {
       help: "Available commands: help, about, skills, projects, contact",
-      about: "Nithin Kumar Gangisetty — AI & ML engineering student at SIMATS Engineering and Digital Engineering Intern at Tredence.",
-      skills: "Programming: Python, JavaScript, Java, SQL\nFrontend: React.js, Flutter\nBackend: FastAPI\nAI/ML: machine learning, model building, Gemini\nDatabases: MongoDB, MongoDB Atlas\nCloud & DevOps: Azure, Docker, Firebase\nTools: Git",
+      about: "Nithin Kumar Gangisetty — Full Stack Developer and AI & ML Engineer, pursuing B.Tech in AI & ML at SIMATS Engineering and working as a Digital Engineering Intern at Tredence.",
+      skills: "Programming: Python, JavaScript, Java, SQL\nFrontend: React.js, Flutter, HTML, CSS\nBackend: FastAPI, REST APIs, API integration\nAI/ML: machine learning, TensorFlow, MobileNetV2, Gemini\nDatabases: MongoDB, MongoDB Atlas, SQL, Lakebase exposure\nCloud & DevOps: Microsoft Azure, Blob Storage, Container Apps, Firebase, Docker\nTools: Git, GitHub, Postman, VS Code",
       projects: "Alien Buster\nEcoGuard\nEmployee Attrition Prediction",
       contact: "Email: nithinkumargangisetty@gmail.com\nGitHub: github.com/NithinkumarGangisetty\nLinkedIn: linkedin.com/in/nithin-kumar-gangisetty-9764852b1/"
     };
