@@ -1099,10 +1099,10 @@
           <article class="project-card reveal">
             <div class="project-top"><span class="project-index">PROJECT 05</span><span class="project-symbol" aria-hidden="true">⌖</span></div>
             <h3>Delivery Route Optimization</h3>
-            <p class="project-description">A machine-learning and map-based workflow for comparing delivery routes using traffic, weather and timing data.</p>
+            <p class="project-description">A delivery-analysis workflow combining travel-time regression, route mapping, and a separate on-time-delivery classification path.</p>
             <div class="project-detail">
               <span class="detail-label">What it does</span>
-              <p>Compares route predictions and displays mapped routes in a Folium visualization.</p>
+              <p>Trains travel-time regressors, compares mapped route options, and includes a separate classifier for on-time delivery labels.</p>
               <span class="detail-label">Built with</span>
               <div class="tags"><span>Python</span><span>XGBoost</span><span>scikit-learn</span><span>pandas</span><span>Folium</span></div>
             </div>
@@ -1110,7 +1110,7 @@
             <a class="project-source-link" href="https://github.com/NithinkumarGangisetty/Machine-learning-Project" target="_blank" rel="noopener noreferrer" aria-label="Delivery route optimization GitHub repository (opens in a new tab)">View GitHub <span aria-hidden="true">↗</span></a>
             <details class="project-details-fallback">
               <summary>Project details</summary>
-              <div><h4>Problem</h4><p>Compare delivery routes using route and operational variables.</p><h4>Architecture notes</h4><p>Colab/Python notebooks train regression models, generate route predictions and create Folium map visualizations.</p><h4>Contribution</h4><p>Repository includes data, notebooks and mapping code; individual feature ownership is not documented.</p></div>
+              <div><h4>Problem</h4><p>Explore delivery-time prediction, route comparison, and on-time delivery classification.</p><h4>Architecture notes</h4><p>Colab/Python notebooks train Linear Regression, Random Forest, and XGBoost models. One workflow predicts delivery times and displays OSRM route alternatives with Folium; a separate workflow classifies the on-time-delivery label from a logistics dataset.</p><h4>Contribution</h4><p>Repository includes data, notebooks, model pipelines, and mapping code; individual feature ownership is not documented.</p></div>
             </details>
           </article>
         </div>
@@ -1175,13 +1175,10 @@
                 <h4>Digital Engineering Intern</h4>
                 <p class="organization">Tredence · Bangalore</p>
                 <ul class="timeline-list">
-                  <li>Developed Python and FastAPI backend modules and service endpoints for a Promo Optimizer / TPO Simulator application.</li>
-                  <li>Integrated application components supporting budget forecasting and what-if simulation workflows.</li>
-                  <li>Worked with Azure application infrastructure, including Blob Storage, Lakebase connectivity and SAS-token configuration.</li>
-                  <li>Tested APIs with Postman and investigated response-size, compression, concurrency and deployment-related issues.</li>
-                  <li>Supported frontend and backend integration across multiple application components.</li>
-                  <li>Used gzip compression, Docker, Git and Azure Container Apps workflows during development and debugging.</li>
-                  <li>Participated in branches, commits, pull requests and code-review-based source control workflows.</li>
+                  <li>Developed backend APIs and services using Python and FastAPI.</li>
+                  <li>Integrated Azure services with application components.</li>
+                  <li>Connected frontend and backend features as part of full-stack development.</li>
+                  <li>Tested API behavior with Postman and used Docker, Git and GitHub in development workflows.</li>
                 </ul>
                 <span class="date">Current</span>
               </article>
@@ -1328,8 +1325,8 @@
     </div>
     <div class="dialog-content">
       <p class="dialog-summary" id="dialog-route-ml-summary">A machine-learning and map visualization workflow for delivery route analysis.</p>
-      <section><h3>Problem statement</h3><p>Compare delivery routes using distance, weather, traffic, vehicle and timing variables.</p></section>
-      <section><h3>Architecture notes</h3><p>The repository includes Python/Colab notebook code for training Linear Regression, Random Forest and XGBoost models, generating route predictions and visualizing routes with Folium.</p></section>
+      <section><h3>Problem statement</h3><p>Explore delivery-time prediction and route comparison, as well as a separate on-time-delivery classification task.</p></section>
+      <section><h3>Architecture notes</h3><p>Python/Colab notebooks train Linear Regression, Random Forest and XGBoost models. One workflow predicts delivery times from operational inputs and displays OSRM route alternatives with Folium. A separate workflow classifies the on-time-delivery label from a logistics dataset.</p></section>
       <section><h3>Technologies</h3><div class="tags"><span>Python</span><span>XGBoost</span><span>Random Forest</span><span>scikit-learn</span><span>pandas</span><span>Folium</span></div></section>
       <section><h3>Source repository</h3><p><a class="project-source-link" href="https://github.com/NithinkumarGangisetty/Machine-learning-Project" target="_blank" rel="noopener noreferrer">View GitHub repository <span aria-hidden="true">↗</span></a></p></section>
     </div>
