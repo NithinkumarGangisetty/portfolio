@@ -461,6 +461,24 @@
     }
     .project-card h3 { position: relative; margin-bottom: 11px; font-size: 19px; font-weight: 600; letter-spacing: -.04em; line-height: 1.35; }
     .project-description { position: relative; margin-bottom: 22px; color: var(--muted); font-size: 13px; line-height: 1.75; }
+    .project-preview {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      margin: 0 0 18px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--surface-raised);
+    }
+    .project-preview img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      transition: transform .55s var(--ease), filter .55s var(--ease);
+    }
+    .project-card:hover .project-preview img { transform: scale(1.025); filter: brightness(1.04); }
     .project-detail { position: relative; margin-top: auto; border-top: 1px solid var(--line); padding-top: 16px; }
     .detail-label { display: block; margin-bottom: 5px; color: var(--subtle); font-size: 9px; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; }
     .project-detail p { margin-bottom: 15px; color: #c6cbc1; font-size: 12px; line-height: 1.6; }
@@ -1028,6 +1046,9 @@
             <div class="project-top"><span class="project-index">PROJECT 02</span><span class="project-symbol" aria-hidden="true">⌖</span></div>
             <h3>EcoGuard</h3>
             <p class="project-description">A full-stack platform where users photograph plants and Gemini AI identifies the species.</p>
+            <div class="project-preview">
+              <img src="ecoguard-splash.webp" alt="EcoGuard mobile application splash visual from the public repository" width="1000" height="1000" loading="lazy" decoding="async">
+            </div>
             <div class="project-detail">
               <span class="detail-label">What it does</span>
               <p>Combines AI-assisted plant identification with a live report heatmap and offline-first mobile experience.</p>
@@ -1036,6 +1057,7 @@
             </div>
             <button class="project-details-trigger" type="button" data-dialog-target="dialog-ecoguard" aria-controls="dialog-ecoguard" aria-haspopup="dialog" aria-label="View EcoGuard project details">Explore project <span aria-hidden="true">↗</span></button>
             <a class="project-source-link" href="https://github.com/NithinkumarGangisetty/Eco_guard_pdd" target="_blank" rel="noopener noreferrer" aria-label="EcoGuard GitHub repository (opens in a new tab)">View GitHub <span aria-hidden="true">↗</span></a>
+            <a class="project-source-link" href="https://github.com/NithinkumarGangisetty/EcoguardPDD" target="_blank" rel="noopener noreferrer" aria-label="EcoGuard FastAPI implementation repository (opens in a new tab)">FastAPI implementation <span aria-hidden="true">↗</span></a>
             <details class="project-details-fallback">
               <summary>Project details</summary>
               <div><h4>Problem</h4><p>Identify plant species from photographs, with reports displayed on a live heatmap.</p><h4>Architecture notes</h4><p>Described as a full-stack platform using React, FastAPI, MongoDB, and Gemini; the portfolio also notes an offline-first mobile experience. Detailed data flow is not documented.</p><h4>Contribution</h4><p>Existing notes describe the platform, report heatmap, and offline-first experience; individual feature ownership is not specified.</p></div>
@@ -1055,6 +1077,40 @@
             <details class="project-details-fallback">
               <summary>Project details</summary>
               <div><h4>Problem</h4><p>Predict which employees are likely to leave.</p><h4>Architecture notes</h4><p>Recorded as a Python machine-learning model and analytics project; model family, training pipeline, and deployment architecture are not specified.</p><h4>Contribution</h4><p>The portfolio reports 88% accuracy and 2nd place in the Madanapalle Institute paper competition; more specific implementation responsibilities are not listed.</p></div>
+            </details>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top"><span class="project-index">PROJECT 04</span><span class="project-symbol" aria-hidden="true">⌬</span></div>
+            <h3>PDF Question Answering with RAG</h3>
+            <p class="project-description">A Streamlit and Python application that answers questions from uploaded PDF documents using embeddings and similarity search.</p>
+            <div class="project-detail">
+              <span class="detail-label">What it does</span>
+              <p>Extracts PDF text, splits it into chunks, creates embeddings and retrieves the most relevant content for a question.</p>
+              <span class="detail-label">Built with</span>
+              <div class="tags"><span>Python</span><span>Streamlit</span><span>Sentence Transformers</span><span>scikit-learn</span><span>PyPDF</span></div>
+            </div>
+            <button class="project-details-trigger" type="button" data-dialog-target="dialog-pdf-rag" aria-controls="dialog-pdf-rag" aria-haspopup="dialog" aria-label="View PDF Question Answering project details">Explore project <span aria-hidden="true">↗</span></button>
+            <a class="project-source-link" href="https://github.com/NithinkumarGangisetty/pdf-question-answering-genai" target="_blank" rel="noopener noreferrer" aria-label="PDF question answering GitHub repository (opens in a new tab)">View GitHub <span aria-hidden="true">↗</span></a>
+            <details class="project-details-fallback">
+              <summary>Project details</summary>
+              <div><h4>Problem</h4><p>Find relevant answers inside PDF documents efficiently.</p><h4>Architecture notes</h4><p>Streamlit or script entry points extract text, split it into chunks, encode with all-MiniLM-L6-v2 and rank cosine similarity.</p><h4>Contribution</h4><p>Repository implementation uses PyPDF, Sentence Transformers and scikit-learn.</p></div>
+            </details>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top"><span class="project-index">PROJECT 05</span><span class="project-symbol" aria-hidden="true">⌖</span></div>
+            <h3>Delivery Route Optimization</h3>
+            <p class="project-description">A machine-learning and map-based workflow for comparing delivery routes using traffic, weather and timing data.</p>
+            <div class="project-detail">
+              <span class="detail-label">What it does</span>
+              <p>Compares route predictions and displays mapped routes in a Folium visualization.</p>
+              <span class="detail-label">Built with</span>
+              <div class="tags"><span>Python</span><span>XGBoost</span><span>scikit-learn</span><span>pandas</span><span>Folium</span></div>
+            </div>
+            <button class="project-details-trigger" type="button" data-dialog-target="dialog-route-ml" aria-controls="dialog-route-ml" aria-haspopup="dialog" aria-label="View Delivery Route Optimization project details">Explore project <span aria-hidden="true">↗</span></button>
+            <a class="project-source-link" href="https://github.com/NithinkumarGangisetty/Machine-learning-Project" target="_blank" rel="noopener noreferrer" aria-label="Delivery route optimization GitHub repository (opens in a new tab)">View GitHub <span aria-hidden="true">↗</span></a>
+            <details class="project-details-fallback">
+              <summary>Project details</summary>
+              <div><h4>Problem</h4><p>Compare delivery routes using route and operational variables.</p><h4>Architecture notes</h4><p>Colab/Python notebooks train regression models, generate route predictions and create Folium map visualizations.</p><h4>Contribution</h4><p>Repository includes data, notebooks and mapping code; individual feature ownership is not documented.</p></div>
             </details>
           </article>
         </div>
@@ -1229,6 +1285,7 @@
           <span>Gemini AI diagnosis</span>
         </div>
         <p style="margin-top:12px"><a class="project-source-link" href="https://github.com/NithinkumarGangisetty/Eco_guard_pdd" target="_blank" rel="noopener noreferrer" aria-label="View EcoGuard source repository (opens in a new tab)">View source repository <span aria-hidden="true">↗</span></a></p>
+        <p style="margin-top:8px"><a class="project-source-link" href="https://github.com/NithinkumarGangisetty/EcoguardPDD" target="_blank" rel="noopener noreferrer" aria-label="View EcoGuard FastAPI implementation repository (opens in a new tab)">View FastAPI implementation <span aria-hidden="true">↗</span></a></p>
       </section>
       <section><h3>Contribution</h3><p>The project notes describe the plant-identification platform, report heatmap, and offline-first mobile experience. Individual feature ownership is not specified.</p></section>
       <section><h3>Technologies</h3><div class="tags"><span>React</span><span>FastAPI</span><span>MongoDB</span><span>Gemini</span></div></section>
@@ -1247,6 +1304,34 @@
       <section><h3>Architecture notes</h3><p>The available notes identify a Python machine-learning model and analytics. Model family, training pipeline, and deployment architecture are not recorded.</p></section>
       <section><h3>Contribution</h3><p>The portfolio reports 88% accuracy and 2nd place in the Madanapalle Institute paper competition. More specific implementation responsibilities are not listed.</p></section>
       <section><h3>Technologies</h3><div class="tags"><span>Python</span><span>Machine Learning</span><span>Analytics</span></div></section>
+    </div>
+  </dialog>
+
+  <dialog class="project-dialog" id="dialog-pdf-rag" aria-labelledby="dialog-pdf-rag-title" aria-describedby="dialog-pdf-rag-summary">
+    <div class="dialog-header">
+      <div><p class="section-kicker">Project detail</p><h2 id="dialog-pdf-rag-title">PDF Question Answering with RAG</h2></div>
+      <form method="dialog"><button class="dialog-close" type="submit" aria-label="Close project details">×</button></form>
+    </div>
+    <div class="dialog-content">
+      <p class="dialog-summary" id="dialog-pdf-rag-summary">A Python application for answering questions from PDF document content.</p>
+      <section><h3>Problem statement</h3><p>Locate relevant content and provide document-grounded answers without manually searching an uploaded PDF.</p></section>
+      <section><h3>Architecture notes</h3><p>The repository provides Streamlit and script entry points. PDF text is extracted with PyPDF, split into chunks, embedded with all-MiniLM-L6-v2, and ranked using cosine similarity.</p></section>
+      <section><h3>Technologies</h3><div class="tags"><span>Python</span><span>Streamlit</span><span>PyPDF</span><span>Sentence Transformers</span><span>scikit-learn</span></div></section>
+      <section><h3>Source repository</h3><p><a class="project-source-link" href="https://github.com/NithinkumarGangisetty/pdf-question-answering-genai" target="_blank" rel="noopener noreferrer">View GitHub repository <span aria-hidden="true">↗</span></a></p></section>
+    </div>
+  </dialog>
+
+  <dialog class="project-dialog" id="dialog-route-ml" aria-labelledby="dialog-route-ml-title" aria-describedby="dialog-route-ml-summary">
+    <div class="dialog-header">
+      <div><p class="section-kicker">Project detail</p><h2 id="dialog-route-ml-title">Delivery Route Optimization</h2></div>
+      <form method="dialog"><button class="dialog-close" type="submit" aria-label="Close project details">×</button></form>
+    </div>
+    <div class="dialog-content">
+      <p class="dialog-summary" id="dialog-route-ml-summary">A machine-learning and map visualization workflow for delivery route analysis.</p>
+      <section><h3>Problem statement</h3><p>Compare delivery routes using distance, weather, traffic, vehicle and timing variables.</p></section>
+      <section><h3>Architecture notes</h3><p>The repository includes Python/Colab notebook code for training Linear Regression, Random Forest and XGBoost models, generating route predictions and visualizing routes with Folium.</p></section>
+      <section><h3>Technologies</h3><div class="tags"><span>Python</span><span>XGBoost</span><span>Random Forest</span><span>scikit-learn</span><span>pandas</span><span>Folium</span></div></section>
+      <section><h3>Source repository</h3><p><a class="project-source-link" href="https://github.com/NithinkumarGangisetty/Machine-learning-Project" target="_blank" rel="noopener noreferrer">View GitHub repository <span aria-hidden="true">↗</span></a></p></section>
     </div>
   </dialog>
 
@@ -1412,7 +1497,7 @@
       help: "Available commands: help, about, skills, projects, contact",
       about: "Nithin Kumar Gangisetty — Full Stack Developer and AI & ML Engineer, pursuing B.Tech in AI & ML at SIMATS Engineering and working as a Digital Engineering Intern at Tredence.",
       skills: "Programming: Python, JavaScript, Java, SQL\nFrontend: React.js, Flutter, HTML, CSS\nBackend: FastAPI, REST APIs, API integration\nAI/ML: machine learning, TensorFlow, MobileNetV2, Gemini\nDatabases: MongoDB, MongoDB Atlas, SQL, Lakebase exposure\nCloud & DevOps: Microsoft Azure, Blob Storage, Container Apps, Firebase, Docker\nTools: Git, GitHub, Postman, VS Code",
-      projects: "Alien Buster\nEcoGuard\nEmployee Attrition Prediction",
+      projects: "Alien Buster\nEcoGuard\nEmployee Attrition Prediction\nPDF Question Answering with RAG\nDelivery Route Optimization",
       contact: "Email: nithinkumargangisetty@gmail.com\nGitHub: github.com/NithinkumarGangisetty\nLinkedIn: linkedin.com/in/nithin-kumar-gangisetty-9764852b1/"
     };
 
